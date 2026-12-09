@@ -1,3 +1,4 @@
+import BannerVideo from "@/components/BannerVideo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -195,7 +196,12 @@ export default function AboutUsPage() {
         style={{ position: "relative", background: "#0c303e", overflow: "hidden", minHeight: 460, display: "flex", alignItems: "center", padding: "92px 28px" }}
       >
         <div style={fill}>
-          <ImageSlot placeholder="Lexta team / factory photo" src={photos.aboutHero.src} width={photos.aboutHero.w} height={photos.aboutHero.h} alt="" />
+          <BannerVideo
+            src="/assets/lexta-supplied/about-banner.mp4"
+            uprightSrc="/assets/lexta-supplied/about-banner-upright.mp4"
+            poster="/assets/lexta-supplied/about-banner-poster.webp"
+            uprightPoster="/assets/lexta-supplied/about-banner-upright-poster.webp"
+          />
         </div>
         <div style={{ ...fill, background: "linear-gradient(100deg,rgba(6,32,42,.92) 0%,rgba(6,32,42,.66) 48%,rgba(6,32,42,.2) 80%)", pointerEvents: "none" }} />
         <div style={{ position: "relative", width: "100%", maxWidth: 1240, margin: "0 auto" }}>

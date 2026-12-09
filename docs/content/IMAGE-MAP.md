@@ -80,3 +80,18 @@ Candidates for future news, CSR or story photos if Lexta approves them. All 2560
 | KAKEL-0530 | Empowered Periods street outreach (a TECNO shop sign is visible; avoid) |
 | KAKEL-9864, KAKEL-9869, KAKEL-9871, KAKEL-9794, KAKEL-9832 | Lexta meeting room, staff and guests with Yazz products |
 | KAKEL-0008, 0026, 0043, 0046, 0057, 0061 | CroxItOut studio set with MX24 TV branding (another company's brand; do not use) |
+
+## Lexta's banners and videos (shared 3 December 2026, added 9 December 2026)
+
+Source: Drive BRAND ASSETS / BANNERS (Jeremy, Lexta) plus BRAND ASSETS / LOGOS. Optimised copies in `apps/lexta/public/assets/lexta-supplied/`.
+
+| Slot | File(s) | From |
+| --- | --- | --- |
+| Home slider, 7 slides | `home-slide-1..7-2400.webp` and `-1440.webp`; phone versions `home-slide-1-portrait.webp`, `home-slide-2-portrait.webp` | HOMEPAGE / LANDSCAPE 1 to 7, PORTRAIT 1 and 2 |
+| About Us top banner (silent looping video) | `about-banner.mp4`, `about-banner-upright.mp4`, posters | ABOUT US BANNER(.mp4 and UPRIGHT) |
+| Our Brands top banner (silent looping video) | `brands-banner.mp4`, `brands-banner-upright.mp4`, posters | OUR BRANDS(.mp4 and UPRIGHT) |
+| Our Brands "At Lexta, we ask" background | `factory-floor.webp` | still from the About Us banner video |
+| Header and footer logo | `assets/lexta-logo.png`, `assets/lexta-logo-white.png` | LOGOS-04 and LOGOS-06 (wordmark and icon, without "Ghana Limited") |
+| Yazz and Hooch logos on Our Brands | `logo-yazz.webp`, `logo-hooch.webp` | LOGOS-01, LOGOS-10 |
+
+Home slides 3 to 7 have no upright phone version; phones show a centre crop. Product pack shots (Lexta Products zip) are not yet loaded into Product Management.

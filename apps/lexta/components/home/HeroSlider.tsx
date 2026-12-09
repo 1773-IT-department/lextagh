@@ -14,6 +14,10 @@ type Slide = {
   body: string;
   bodyMax: number;
   img: string;
+  /** Smaller copy for screens up to about 1440 px wide. */
+  small?: string;
+  /** Upright version for phones (1080 x 1830), when Lexta supplied one. */
+  portrait?: string;
   w: number;
   h: number;
   alt: string;
@@ -26,23 +30,56 @@ const SHADE = "linear-gradient(100deg,rgba(6,32,42,.9) 0%,rgba(6,32,42,.62) 45%,
 const SLIDE_TRANSITION = "transform .85s cubic-bezier(.3,.7,.2,1)";
 const INTERVAL = 6500; // prototype heroInterval default
 
+const A = "/assets/lexta-supplied";
+/** Lexta's own banner photos (Drive, BRAND ASSETS / BANNERS / HOMEPAGE, 3 December 2026). Copy only from Lexta's sources. */
 const slides: Slide[] = [
   {
     eyebrow: "Lexta Ghana Limited", title: "Caring for you ", highlight: "every\u00a0day", titleSize: 58, titleLeading: 1.05,
     body: "Quality, affordability and everyday care, proudly from Ghana. Discover the Lexta family of brands serving personal care, feminine care, oral care, home and tissue needs, baby care and food.", bodyMax: 460,
-    img: "/assets/hero-family-products.png", w: 1774, h: 887, alt: "Ghanaian family at home with Lexta and Yazz products", focus: "70% center",
+    img: `${A}/home-slide-2-2400.webp`, small: `${A}/home-slide-2-1440.webp`, portrait: `${A}/home-slide-2-portrait.webp`, w: 2400, h: 1100,
+    alt: "A Ghanaian family sharing a meal at home, with a Yazz kitchen towel on the table", focus: "62% center",
     ctas: [{ label: "Explore Our Brands", href: "/our-brands" }, { label: "Partner with Us", href: "/partner-with-us", ghost: true }],
   },
   {
-    eyebrow: "Manufacturing Excellence", title: "What is care without ", highlight: "quality?", titleSize: 56, titleLeading: 1.06,
-    body: "Our production ecosystems operate under stringent international hygiene and regulatory benchmarks, ensuring every batch meets rigorous safety criteria.", bodyMax: 470,
-    img: "/assets/hero-factory.png", w: 1774, h: 887, alt: "Production line packing Yazz and Corn Flakes", focus: "78% center",
-    ctas: [{ label: "About Us", href: "/about-us" }],
+    eyebrow: "Hooch", title: "Fuelled by ", highlight: "integrity", titleSize: 56, titleLeading: 1.06,
+    body: "Hooch is a food brand within the Lexta Ghana Limited family, created to make breakfast and snack moments enjoyable, practical and accessible.", bodyMax: 470,
+    img: `${A}/home-slide-1-2400.webp`, small: `${A}/home-slide-1-1440.webp`, portrait: `${A}/home-slide-1-portrait.webp`, w: 2400, h: 1100,
+    alt: "Hooch Corn Flakes and Frosted Flakes boxes beside a bowl of cereal in a sunny kitchen", focus: "75% center",
+    ctas: [{ label: "Explore Hooch", href: "/our-brands#hooch" }],
+  },
+  {
+    eyebrow: "Linzzy", title: "Sophisticated ", highlight: "protection", titleSize: 56, titleLeading: 1.06,
+    body: "Linzzy is a feminine, maternal and baby care brand created to support the personal care needs of women, mothers and growing families.", bodyMax: 470,
+    img: `${A}/home-slide-3-2400.webp`, small: `${A}/home-slide-3-1440.webp`, w: 2400, h: 1100,
+    alt: "A woman training at the gym with Linzzy sanitary towel packs", focus: "70% center",
+    ctas: [{ label: "Explore Linzzy", href: "/our-brands#linzzy" }],
+  },
+  {
+    eyebrow: "Yazz", title: "The champion of the ", highlight: "everyday", titleSize: 56, titleLeading: 1.06,
+    body: "Trusted quality made for everyday living. From feminine care and baby essentials to oral care, home care and tissues, Yazz brings practical care into the moments that matter.", bodyMax: 480,
+    img: `${A}/home-slide-4-2400.webp`, small: `${A}/home-slide-4-1440.webp`, w: 2400, h: 1100,
+    alt: "A young woman dancing beside Yazz sanitary pad packs", focus: "70% center",
+    ctas: [{ label: "Explore Yazz", href: "/our-brands#yazz" }],
+  },
+  {
+    eyebrow: "Yazz oral care", title: "Clean and ", highlight: "healthy teeth", titleSize: 56, titleLeading: 1.06,
+    body: "For natural fresh breath, clean and healthy teeth. Protection against unpleasant sensations from hot and cold foods and drinks.", bodyMax: 470,
+    img: `${A}/home-slide-5-2400.webp`, small: `${A}/home-slide-5-1440.webp`, w: 2400, h: 1100,
+    alt: "A family brushing their teeth together with Yazz toothpaste and toothbrushes", focus: "65% center",
+    ctas: [{ label: "Explore Yazz", href: "/our-brands#yazz" }],
+  },
+  {
+    eyebrow: "Yazz baby care", title: "Cottony soft, ", highlight: "super absorbent", titleSize: 56, titleLeading: 1.06,
+    body: "Elastic waist. Up to 12 hours leakage protection. Cottony soft. Super absorbent.", bodyMax: 440,
+    img: `${A}/home-slide-6-2400.webp`, small: `${A}/home-slide-6-1440.webp`, w: 2400, h: 1100,
+    alt: "A baby playing on a blanket surrounded by Yazz diapers, pull up pants and baby wipes", focus: "60% center",
+    ctas: [{ label: "Explore Yazz", href: "/our-brands#yazz" }],
   },
   {
     eyebrow: "CSR / Community Impact", title: "Our care extends beyond ", highlight: "our products", titleSize: 56, titleLeading: 1.06,
     body: "Through education, hygiene awareness, environmental responsibility and community partnerships, Lexta seeks to help create healthier, more informed and more sustainable communities.", bodyMax: 490,
-    img: "/assets/hero-cervical-screening.png", w: 1536, h: 1024, alt: "Lexta and MWAG cervical cancer awareness and screening outreach", focus: "78% center",
+    img: `${A}/home-slide-7-2400.webp`, small: `${A}/home-slide-7-1440.webp`, w: 2400, h: 1100,
+    alt: "Lexta cervical cancer outreach: health workers screening women at a community event", focus: "70% center",
     ctas: [{ label: "Our CSR work", href: "/corporate-social-responsibility" }],
   },
 ];
@@ -130,8 +167,20 @@ export default function HeroSlider() {
         const Title = k === 0 ? "h1" : "h2";
         return (
           <div key={k} data-slide={k} inert={k !== 0} aria-hidden={k !== 0 || undefined} style={{ ...fill, transform: k === 0 ? "translateX(0)" : "translateX(100%)", transition: SLIDE_TRANSITION }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={sl.img} alt={sl.alt} width={sl.w} height={sl.h} style={{ ...fill, width: "100%", height: "100%", objectFit: "cover", objectPosition: sl.focus, display: "block" }} />
+            <picture>
+              {sl.portrait && <source media="(max-width: 700px)" srcSet={sl.portrait} />}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={sl.img}
+                srcSet={sl.small ? `${sl.small} 1440w, ${sl.img} 2400w` : undefined}
+                sizes="100vw"
+                alt={sl.alt}
+                width={sl.w}
+                height={sl.h}
+                fetchPriority={k === 0 ? "high" : undefined}
+                style={{ ...fill, width: "100%", height: "100%", objectFit: "cover", objectPosition: sl.focus, display: "block" }}
+              />
+            </picture>
             <div style={{ ...fill, background: sl.shade ?? SHADE, pointerEvents: "none" }} />
             <div style={{ ...fill, display: "flex", alignItems: "center", pointerEvents: "none" }}>
               <div className={s.heroInner}>

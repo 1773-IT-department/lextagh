@@ -1,3 +1,4 @@
+import BannerVideo from "@/components/BannerVideo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
@@ -102,13 +103,11 @@ export default async function OurBrandsPage() {
         style={{ position: "relative", background: "#0c303e", overflow: "hidden", minHeight: 440, display: "flex", alignItems: "center", padding: "88px 28px" }}
       >
         <div style={{ position: "absolute", inset: 0 }}>
-          <ImageSlot
-            placeholder="Group shot of all three brands together"
-            src="/brands-hero-family.png"
-            width={1536}
-            height={1024}
-            alt=""
-            style={{ display: "block", width: "100%", height: "100%" }}
+          <BannerVideo
+            src="/assets/lexta-supplied/brands-banner.mp4"
+            uprightSrc="/assets/lexta-supplied/brands-banner-upright.mp4"
+            poster="/assets/lexta-supplied/brands-banner-poster.webp"
+            uprightPoster="/assets/lexta-supplied/brands-banner-upright-poster.webp"
           />
         </div>
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(100deg,rgba(6,32,42,.94) 0%,rgba(6,32,42,.7) 46%,rgba(6,32,42,.22) 82%)", pointerEvents: "none" }} />
@@ -150,7 +149,7 @@ export default async function OurBrandsPage() {
           <div style={twoCol}>
             <div>
               <div style={logoBadge}>
-                <img src="/assets/original/web/lexta-lexta-brand-yazz1-e1779978936763.webp" alt="Yazz" style={{ height: 56, width: "auto", display: "block" }} />
+                <img src="/assets/lexta-supplied/logo-yazz.webp" alt="Yazz" style={{ height: 56, width: "auto", display: "block" }} />
               </div>
               <div style={{ ...eyebrow, marginTop: 22 }}>The champion of the everyday</div>
               <h2 style={brandH2}>Yazz</h2>
@@ -224,7 +223,7 @@ export default async function OurBrandsPage() {
           <div style={twoCol}>
             <div>
               <div style={logoBadge}>
-                <img src="/assets/original/web/lexta-hooch-logo.webp" alt="Hooch" style={{ height: 52, width: "auto", display: "block" }} />
+                <img src="/assets/lexta-supplied/logo-hooch.webp" alt="Hooch" style={{ height: 52, width: "auto", display: "block" }} />
               </div>
               <div style={{ ...eyebrow, marginTop: 22 }}>Fuelled by integrity</div>
               <h2 style={brandH2}>Hooch</h2>
@@ -259,8 +258,8 @@ export default async function OurBrandsPage() {
 
       <section id="standard" data-screen-label="One standard" data-reveal="1" style={{ position: "relative", background: "#0b2f3d", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0 }}>
-          {/* [PLACEHOLDER: real factory floor or production line photo from Lexta] */}
-          <ImageSlot placeholder="Real factory floor / production line photo" />
+          {/* Still from Lexta's own About Us banner video (factory floor). */}
+          <ImageSlot placeholder="Real factory floor / production line photo" src="/assets/lexta-supplied/factory-floor.webp" width={1920} height={960} alt="" style={{ display: "block", width: "100%", height: "100%" }} />
         </div>
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(95deg,rgba(8,42,55,.95),rgba(8,42,55,.7))", pointerEvents: "none" }} />
         <div className={p.pad82} style={{ position: "relative", maxWidth: 1240, margin: "0 auto" }}>
